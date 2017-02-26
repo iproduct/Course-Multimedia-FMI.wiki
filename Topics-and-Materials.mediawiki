@@ -33,53 +33,38 @@
 
 |-
 |5
-|Основни езикови конструкции за управление хода на програмата – оператори ''if-else, while, do-while, for, for each (за масиви и колекции), break, continue, switch'' и др. Mutable и immutable класове. Работа с низове – ''String, StringBuilder''. Форматиран изход: ''String.format() & Formatter.format()'' - синтаксис и основни флагове.
-|TIJ3 - Ch3 : Controlling Program Flow; <br>[https://docs.oracle.com/javase/8/docs/api/java/util/Formatter.html#syntax Javadoc: ''Formatter.format()'' синтаксис]
+|Новости в ЕCMAScript 2015 (ES 6, Harmony) - класове, конструктори, let и var, ламбда функции (=>), Promises. JavaScript модули и модулни системи - CommonJS и ES 6. Инструменти за изглаждане на уеб приложения (build toolchain) - npm, babel, babel-cli, system.js, lite-server,  webpack. Конфигуриране на ES6 среда за разработка със System.js и Webpack, Webpack Dev Server, Hot Module Replacement, development/production конфигурации.
+|
 
 |-
 |6
-|Инициализация на членове на обекти, конструктори, финализиране и garbage collector. Конструктури по подразбиране. Method overloading. Видове инициализация. Инициализация на статични атрибути. Статични и нестатични блокове. Ред на инициализация.
-|TIJ3 - Ch4 : Initialization & Cleanup
+|Въведение в TypeScript – функции, интерфейси, duck typing,  класове и конструктори, public/private свойства, get and set достъп до свойства, static и instance страни, функционални типове и интерфейси, ламбда изрази и използване на this, optional/ default/ rest параметри,  разширяване на интерфейси, enums. Модули в TypeScript – namespaces/ modules, използване на import, export и require. Взаимодействие с външни JS библиотеки – ambient декларации на типове и ambient модули. Резолюция на модули. Зареждане на модули със System.js. Generic параметри на типа – generic функции и класове, generic конструктори, bounded generics. Извеждане на типа (type inference) и съвместимост на типове (type compatibility). Смесване на декларации  (declaration merging). Декоратори. Конфигуриране, изграждане и разгръщане на TypeScript проект – tsconfig.json, typings, опции на компилатора. Интеграция с билд инструменти – tsc, npm, webpack. 
+|
 
 
 |-
 |7
-|Масиви и работа с тях – инициализация, обхождане, сравняване, запълване, копиране, сортиране, търсене. Многомерни масиви. Програмна реализация на алгоритми използващи масиви - примери.
-|TIJ3 - Ch4 : Initialization & Cleanup : Array Initialization; <br>TIJ3 - Ch11 : Collections of Objects: Arrays
+|Използване на библиотеките jQuery, Bootstrap, Materialize (Google Material Design спецификация) за реализиране на адаптивни към устройството мобилни и уеб (responsive web design) приложения с високо качество на потребителското изживяване (UX). 
+|
 
 |-
 |8
-|Пакети и спецификатори за достъп – ''public, private, protected'', пакетна видимост. Многократно използване на класовете – наследяване и композиция. Синтаксис и семантика на наследяването в езика Java™. Критерии за избор на наследяване или композиция. Ред на инициализация при наследяване. Комбиниране на наследяване и композиция. Примери.
-|TIJ3 - Ch5 : Hiding the Implementation; <br>TIJ3 - Ch6 : Reusing Classes
+|Single Page Applications (SPA) с ReactJS, JSX и ECMAScript 6 – MV* шаблони. Изграждане на React компоненти и примерно приложение - Comments Manager. React API. Използване на JSX в React. Показване на динамични стойности. Композиране на компоненти с използване на свойства. Компоненти запазващи вътрешно състояние (stateful components) – установяване на начално състояние, промяна на състояние на компонент. Събития в React, обработка на  DOM събития. JSX  в дълбочина – разлики с HTML, трансформация към JavaScript, изрази, if-else. Композиция на компоненти – собственост (ownership), this.props.children,  React.Children utilities, child reconciliation, stateful children и dynamic children с използване на ключове. Трансфер на свойства. Използване на миксини и ES6 класове. Чисти (stateless, pure) функции като компоненти. Интеграция с други JavaScript библиотеки. Използване на markdown -  __html, dangerouslySetInnerHTML.  Ajax заявки с използване на jQuery. Работа с форми – интерактивни свойства, контролирани и неконтролирани компоненти. React Router – пътища и компоненти, именувани компоненти, параметри напътя, връзки, вложени пътища, активни пътища, redirection, histories – browserHistory и hashHistory. 
+|
 
 |-
 |9
-|Автоматично преобразуване към базовия клас (''Upcasting''). ''Final'' данни, методи и класове. ''Blank finals''. ''Overriding''. Разлики между ''Overriding'' и ''Overloading'' - използване на анотации в кода. Полиморфизъм. Абстрактни класове и методи. Примери.
-|TIJ3 - Ch6 : Reusing Classes; <br>TIJ3 - Ch7 : Polymorphism
+|Single Page Applications (SPA) с Angular 2 и TypeScript - Angular Command Line Interface (CLI), свързване (binding), интерполация и вградени директиви, форми и валидация, Angular 2 услуги и инжектиране на зависимостите (Dependency injection - DI), рутиране и HTML 5 History API, асинхронни операции и реактивно програмиране (Angular 2 HTTP client и RxJS), Test Driven Development (TDD), анимации. Разработка на примерно приложение - Products Manager.
+|
 
 |-
 |10
-|Интерфейси - предназначение, употреба, синтаксис. Класове реализиращи интерфейси (''implements''). Наследяване на интерфейси. Зависимост от интерфейси вместо от класове - ''Dependency Inversion Principle (DIP)''. Влагане на интерфейси и класове: вътрешни класове и интерфейси - предназначение, синтаксис, основни случаи на употреба. Моделиране с използване на наследяване, полиморфизъм, интерфейси и абстрактни класове - пример: колекции в Java™.
-|TIJ3 - Ch8: Interfaces & Inner Classes; <br>[https://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29 SOLID принципи (object-oriented design)]<br>TIJ3 - Ch11: Collections of Objects : Container taxonomy
+|HTTP протокол и мултимедийни типове (MIME типове). Разработка на уеб услуги (APIs) – JavaScript Object Notation (JSON) APIs на Node.js + Express  сървърна платформа. Съхраняване и извличане на данните в/от NoSQL база от данни MongoDB/ RethinkDB. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia as the Engine of Application State)
+|
 
 |-
 |11
-|Статични и нестатични вътрешни класове. ''Closures'' - създаване на обект от вътрешния клас в контекста на обект от външния клас. Достъп до състоянието на обекта от външния клас във вътрешния - изсквания: ''final'' и ''effectively final''). Оператори ''инстанция.new'' и ''инстанция.this''. Анонимни вътрешни класове. Примери.
-|TIJ3 - Ch8: Interfaces & Inner Classes
-
-|-
-|12
-|Обработка на изключения. Класът ''Exception''.  ''Try'' блок и приложението му. Прихващане и предаване на изключение. Дефиниране на собствени изключения - основни конструктори. Програмен стек в момента на възникване на изключение (''stack trace''). Обработка на множество изключения - подредба на ''catch'' клаузите. ''Checked'' и ''not checked'' изключения - клас ''RuntimeException'' и особености при неговата употреба. Подаване на изключение като причина за друго изключение. Блок ''finally'' и неговата употреба.
-|TIJ3 - Ch9 : Error Handling with Exceptions
-
-|-
-|13
-|Използване на готови  структури от данни на езика Java™: колекции (''Collection'') и списъци (''List''), множества (''Set''), асоциативни списъци (''Map''), хеш-таблици. Основни интерфейси и конкретни класове за реализация. Сравнение на различните реализации и избор на реализация в зависимост от предназначението.
-| TIJ3 - Ch11: Collections of Objects; <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf]; <br>TIJ4 - Ch: Holding Your Objects
-
-|-
-|14
-|Създаване и използване на параметризирани типове данни (''Generics''). Параметризирани (''generic'') класове и методи. Примери за употреба. ''Diamond(&lt;&gt;)'' оператор и ''generic type inference''. Взаимо-заменяемост на параметризирани типове данни. ''Wildcard generics''. Особености при реализацията на параметризирани типове данни в Java™ - ''Type erasure'' срещу ''Reification''.
-| [http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf];<br>TIJ4 - Ch: Holding Your Objects; <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Oracle® Generics Tutorial]
+|Разработка на интерактивни мултимедийни приложения с HTML 5 и JavaScript APIs – Audio, Video, Canvas, Camera & Microphone, Geolocation & Maps, Local Storage, History, File API, WebSocket. Разработка на цялостно разпределено хипермедийно приложение (Web 2.0 Mashup) от край до край – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST / JSON APIs и БД.
+|
 
 |}
