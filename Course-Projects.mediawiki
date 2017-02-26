@@ -28,9 +28,10 @@
 
 Максималният брой участници в проекта е четирима. Предложеният план няма да бъде задължителен, а ориентировъчен и ще послужи като основа за следващо доразвиване по време на работата по проекта.
 
-Примерно Задание 1: [http://iproduct.org/course/mmt/materials/MMT_Assignment_1_Example_v5.pdf "Кратко описание на идеята си за проекта" (.pdf)]    -    [http://iproduct.org/course/mmt/materials/MMT_Assignment_1_template.docx Празен шаблон на документ за Задание 1 (.docx)]
 
-Примерно Задание 3: [http://iproduct.org/course/mmt/materials/MMT_Assignment_3_Example_2015.pdf "Резултати от тестване на начален прототип" (.pdf)]    -    [http://iproduct.org/course/mmt/materials/MMT_Assignment_3_Example_2015.docx Шаблон на документ за Задание 3 (.docx)]
+* Примерно Задание 1: [http://iproduct.org/course/mmt/materials/MMT_Assignment_1_Example_v5.pdf "Кратко описание на идеята си за проекта" (.pdf)]    -    [http://iproduct.org/course/mmt/materials/MMT_Assignment_1_template.docx Празен шаблон на документ за Задание 1 (.docx)]
+
+* Примерно Задание 3: [http://iproduct.org/course/mmt/materials/MMT_Assignment_3_Example_2015.pdf "Резултати от тестване на начален прототип" (.pdf)]    -    [http://iproduct.org/course/mmt/materials/MMT_Assignment_3_Example_2015.docx Шаблон на документ за Задание 3 (.docx)]
 
 При разработването на проектите, трябва да се спазват [http://iproduct.org/course/mmt/rec.html изискванията към курсовите проекти].
 
