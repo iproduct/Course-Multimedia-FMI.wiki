@@ -4,6 +4,9 @@
 
 IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1tt0hpD6e3vkwLwvjqD5dAzC0CMdqheC3hdXHEe2Ndlg/edit?usp=sharing Shared document in GoogleDocs].
 
+=== Course Program and Materials ===
+# [http://iproduct.org/wp-content/uploads/2017/02/Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
+
 === Main Learning Resources/Textbooks: ===
 # '''TIJ3''': Thinking in Java - 3rd edition, Bruce Eckel - [http://www.mindviewinc.com/downloads/TIJ-3rd-edition4.0.zip]
 # '''TIJ4''': Thinking in Java - 4th edition, Bruce Eckel - [http://www.mindviewinc.com/Books/TIJ4/]
