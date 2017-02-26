@@ -11,14 +11,14 @@
 |- 
 |1
 |Представяне на курса, въведение в областта. Видове медии. Основни термини и понятия. Хипертекст и хипермедия. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia Аs Тhe Engine Оf Application State). Разработка от край до край на цялостни, разпределени хипермедийни приложения (Web 2.0 Mashups) – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST и БД
-|* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation 1: Basic Web Concepts, HTTP [PDF,BG]]
+|* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation 0: Basic Web Concepts, HTTP [PDF,BG]]
 * Usability Recommendations by Jakub Linowski: [http://goodui.org ]
-* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation 2: Multimedia, Hypermedia, REST [PDF,EN]]
+* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation 1: Multimedia, Hypermedia, REST [PDF,EN]]
 
 |-
 |2
 |Мултимедия и Интернет – специфика на проектирането на мултимедийни уеб приложения. Проектиране и тестване на изживяването на потребителите – User Experience (UX). Стартиране на мултимедиен уеб проект – дефиниране на целите, анализ на групите потребители и техните нужди. Дефиниране на сценарии за употреба. Подход на прототипиране. Lean UX методология за разработка на мултимедийни уеб приложения. 
-|* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation 2: Multimedia, Hypermedia, REST [PDF,EN]]
+|* [http://iproduct.org/wp-content/uploads/2017/02/Design_Usability_LeanUX.pdf Presentation 2: Design_Usability_LeanUX [PDF,BG]]
 
 
 |-
