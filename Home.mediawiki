@@ -6,10 +6,21 @@ IMPORTANT: All course participants should register with valid e-mail in [https:/
 
 '''[http://iproduct.org/wp-content/uploads/2017/02/UchebnaPrograma_MMT_2017.pdf Multimedia Technologies Course Program [.PDF]]'''
 
-=== Main Learning Resources/Textbooks: ===
-# '''TIJ3''': Thinking in Java - 3rd edition, Bruce Eckel - [http://www.mindviewinc.com/downloads/TIJ-3rd-edition4.0.zip]
-# '''TIJ4''': Thinking in Java - 4th edition, Bruce Eckel - [http://www.mindviewinc.com/Books/TIJ4/]
-# '''IPJ''': Въведение в програмирането с Java, С. Наков и колектив - [http://www.introprogramming.info/intro-java-book/]
-# '''ODS''': Open Data Structures (in Java), Pat Morin - [http://opendatastructures.org/ods-java.pdf]
-# '''JD''': Java Data, Particle - [http://www.theparticle.com/javadata2.html]
-# '''OJT''': Oracle Java tutorials - [https://docs.oracle.com/javase/tutorial/index.html]
+=== Main Learning Resources: ===
+# W3C website – [http://w3.org]
+# TypeScript – [http://www.typescriptlang.org/]  
+# W3Schhols – [http://www.w3schools.com/]
+# Mozilla Developer Network – [https://developer.mozilla.org/]
+# HTML 5 Demos and Examples – [http://html5demos.com/]
+# Gothelf, J., Lean UX: Applying Lean Principles to Improve User Experience, O'Reilly, 2013 
+# Osmani, A., Learning JavaScript Design Patterns, O'Reilly - Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 – [http://addyosmani.com/resources/essentialjsdesignpatterns/book/]
+# Node.js – [https://nodejs.org/en/]
+# Express.js – [http://expressjs.com/]
+# Mardan, A., Pro Express.js: Master Express.js: The Node.js Framework For Your Web Development, 1st ed., APress, 2014, ISBN-10: 1484200381
+# Augarten, B., Kuo, M., Lin, E., Shaikh, A., Soriani, F., Tisserand, G., Zhang, C.,  Zhang, K, Express.js Blueprints. Packt Publishing, 2015, ISBN 978-1-78398-302-5
+# jQuery – [https://jquery.com/]
+# Angular 2 – [https://angular.io/docs/ts/latest/]
+# React.js – [https://facebook.github.io/react/]
+# GIMP graphics editor – [http://www.gimp.org/]
+# InkScape graphics editor – [http://inkscape.org/]
+# Audacity audio editor – [http://audacity.sourceforge.net/]
