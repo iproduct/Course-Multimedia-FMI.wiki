@@ -1,5 +1,5 @@
 == Multimedia Technologies ==
-'''Преподавател: Траян Илиев'''<br>
+'''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
 {| class="wikitable"
