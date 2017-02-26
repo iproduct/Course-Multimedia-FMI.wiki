@@ -18,7 +18,7 @@
 |-
 |2
 |Мултимедия и Интернет – специфика на проектирането на мултимедийни уеб приложения. Проектиране и тестване на изживяването на потребителите – User Experience (UX). Стартиране на мултимедиен уеб проект – дефиниране на целите, анализ на групите потребители и техните нужди. Дефиниране на сценарии за употреба. Подход на прототипиране. Lean UX методология за разработка на мултимедийни уеб приложения. 
-|* [http://iproduct.org/wp-content/uploads/2017/02/Design_Usability_LeanUX.pdf Presentation 2: Design_Usability_LeanUX [PDF,BG]]
+|* [http://iproduct.org/wp-content/uploads/2017/02/Design_Usability_LeanUX.pdf Presentation 2: Design. Usability. User Experience (UX). LeanUX [PDF,BG]]
 
 
 |-
