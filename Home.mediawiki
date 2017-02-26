@@ -5,7 +5,7 @@
 IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1I38bryeUHQxj6-Ctag9e26wd1Rv8wEqelY-4h1ybxiE/edit?usp=sharing Shared document in GoogleDocs].
 
 === Course Program ===
-# [http://iproduct.org/wp-content/uploads/2017/02/UchebnaPrograma_MMT_2017.pdf Multimedia Technologies Course Program [.PDF]]
+'''[http://iproduct.org/wp-content/uploads/2017/02/UchebnaPrograma_MMT_2017.pdf Multimedia Technologies Course Program [.PDF]]'''
 
 === Main Learning Resources/Textbooks: ===
 # '''TIJ3''': Thinking in Java - 3rd edition, Bruce Eckel - [http://www.mindviewinc.com/downloads/TIJ-3rd-edition4.0.zip]
