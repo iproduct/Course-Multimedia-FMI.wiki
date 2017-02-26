@@ -11,8 +11,8 @@
 |- 
 |1
 |Представяне на курса, въведение в областта. Видове медии. Основни термини и понятия. Хипертекст и хипермедия. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia Аs Тhe Engine Оf Application State). Разработка от край до край на цялостни, разпределени хипермедийни приложения (Web 2.0 Mashups) – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST и БД
-|[http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation 1: Basic Web Concepts [PDF,BG]] <br>
-Usability Recommendations by Jakub Linowski: [http://goodui.org ] <br>
+|* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation 1: Basic Web Concepts [PDF,BG]]
+* Usability Recommendations by Jakub Linowski: [http://goodui.org ]
 
 |-
 |2
