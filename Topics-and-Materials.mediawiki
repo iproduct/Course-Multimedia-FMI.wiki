@@ -24,7 +24,7 @@
 |-
 |3
 |Вградени типове данни в езика Java™. Променливи и константи. Създаване на нови типове данни – класове, методи и атрибути. Създаване, компилиране и изпълнение на Java™ програма. Използване на интегрирана среда за разработка на софтуер Eclipse. Коментари и стил на документиране.
-|TIJ3 - Ch2 : Everything is an Object, <br>[http://www.vogella.com/tutorials/Eclipse/article.html Best Eclipse IDE Tutorial (Lars Vogell)]
+|* [http://iproduct.org/wp-content/uploads/2017/02/IPT_JS_App_Development_2016_01.pdf Presentation 3: Object-oriented and functional JavaScript. Prototypal and classical inheritance. Design patterns [PDF,EN]]
 
 |-
 |4
