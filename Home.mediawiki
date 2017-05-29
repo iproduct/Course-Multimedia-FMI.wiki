@@ -2,8 +2,9 @@
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
+=== Important Dates
 {| class="wikitable"
-|+ '''Important Dates:'''
+|- '''Important Dates:'''
 |-
 ! Due Date
 ! Deliverable
