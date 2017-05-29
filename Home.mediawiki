@@ -3,7 +3,7 @@
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
 {| class="wikitable"
-|- '''Important Dates:'''
+|+ '''Important Dates:'''
 |-
 ! Due Date
 ! Deliverable
