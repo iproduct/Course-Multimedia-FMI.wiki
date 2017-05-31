@@ -46,6 +46,7 @@
 |6
 |Въведение в TypeScript – функции, интерфейси, duck typing,  класове и конструктори, public/private свойства, get and set достъп до свойства, static и instance страни, функционални типове и интерфейси, ламбда изрази и използване на this, optional/ default/ rest параметри,  разширяване на интерфейси, enums. Модули в TypeScript – namespaces/ modules, използване на import, export и require. Взаимодействие с външни JS библиотеки – ambient декларации на типове и ambient модули. Резолюция на модули. Зареждане на модули със System.js. Generic параметри на типа – generic функции и класове, generic конструктори, bounded generics. Извеждане на типа (type inference) и съвместимост на типове (type compatibility). Смесване на декларации  (declaration merging). Декоратори. Конфигуриране, изграждане и разгръщане на TypeScript проект – tsconfig.json, typings, опции на компилатора. Интеграция с билд инструменти – tsc, npm, webpack. 
 | * [http://iproduct.org/wp-content/uploads/2017/03/Angular2_TypeScript_Iliev_2017_01.pdf Presentations 1: Introduction to TypeScript]
+* [https://www.typescriptlang.org/docs/home.html TypeScript Documentation Handbook]
 
 
 |-
