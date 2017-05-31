@@ -1,3 +1,4 @@
+= Multimedia Technologies =
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
