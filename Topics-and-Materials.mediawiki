@@ -29,7 +29,13 @@
 |-
 |4
 |Разработка на растерна, векторна графика и анимация – специфика, техники, технологии, файлови формати, инструментални средства, Web графика и анимация, анимация с CSS 3. Използване на <canvas> таг и JS програмни интерфейси (API) за визуализация на графика с HTML 5. Събитийно-ориентирано програмиране с JavaScript. Разработка на интерактивни мултимедийни приложения с HTML 5 и JavaScript – слушатели на събития, drag-and-drop. Разработка на видео за уеб – специфика, технологии, файлови формати, инструменти. Вграждане на видео с HTML 5 таг <video>, създаване на собствен видео плейър с HTML 5 и JS. Разработка на аудио материали за уеб – специфика, технологии, файлови формати, инструменти. Вграждане на звук в мултимедийни уеб приложения с HTML 5 таг <audio>. Създаване на уеб игри чрез комбиниране на анимация, интерактивност и звук с HTML 5 и JS.
-|
+|* [http://iproduct.org/course/mmt/materials/WebDesign_2.pdf Графика за уеб [.pdf]]
+* [http://iproduct.org/course/mmt/materials/Animation_Techniques.pdf Анимация и техники за анимация [.pdf]]
+* [http://iproduct.org/course/mmt/materials/WebDesign_3.pdf Уеб мултимедия. Вграждане на аудио и видео с HTML 5 [.pdf]]
+* [http://www.w3schools.com/html/html5_canvas.asp Урок за <canvas> таг на W3Schools]
+*[https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Canvas_tutorial Урок за графика с <canvas> на Mozilla Developer Network (MDN)]
+*[http://iproduct.org/course/mmt/materials/Novelties_in_JS.pdf Презентация: Новости в JavaScript. Събитийно-оринетирано програмиране с JavaScript.[.pdf]]
+* [http://www.w3schools.com/html/html_media.asp Уеб мултимедия - уроци от W3Schools]
 
 |-
 |5
