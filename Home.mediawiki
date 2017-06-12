@@ -31,6 +31,10 @@
 
 '''IMPORTANT''': All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1I38bryeUHQxj6-Ctag9e26wd1Rv8wEqelY-4h1ybxiE/edit?usp=sharing Shared document in GoogleDocs].
 
+=== Test Results ===
+'''[https://docs.google.com/spreadsheets/d/14PFeFHyDwXBaP_v2ImGQolzTuHBlVuvUTfuw63--3mY/edit?usp=sharing Test Results 2017]'''
+
+
 === Course Program and Materials ===
 
 # '''[http://iproduct.org/wp-content/uploads/2017/02/UchebnaPrograma_MMT_2017.pdf Multimedia Technologies Course Program [.PDF]]'''
