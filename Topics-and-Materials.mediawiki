@@ -8,12 +8,14 @@
 ! No
 ! Topic
 ! Materials
+
 |- 
 |1
 |Представяне на курса, въведение в областта. Видове медии. Основни термини и понятия. Хипертекст и хипермедия. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia Аs Тhe Engine Оf Application State). Разработка от край до край на цялостни, разпределени хипермедийни приложения (Web 2.0 Mashups) – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST и БД.
 |* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation: Basic Web Concepts, HTTP [PDF,BG]]
 * [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation: Multimedia, Hypermedia, REST [PDF,EN]]
-* [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2018_011.pdf Presentation: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. [PDF]
+* [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2018_011.pdf Presentation: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. [PDF,EN]]
+
 
 |-
 |2
