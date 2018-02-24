@@ -21,6 +21,7 @@
 |* [http://iproduct.org/wp-content/uploads/2017/02/Design_Usability_LeanUX.pdf Presentation: Design. Usability. User Experience (UX). LeanUX [PDF,BG]]
 * Usability Recommendations by Jakub Linowski: [http://goodui.org ]
 
+
 |-
 |3
 |Обектно-ориентиран JavaScript. Примитивни типове и обекти. Достъп до обектите по референция. Свойства функции и методи. Използване на this. Методи call,  apply и bind. Прототипно наследяване (prototypal inheritance), полиморфизъм и предефиниране на методи (method overriding), класове и конструктори. Класово наследяване и използване на instanceof. Шаблони при реализация на обектно-ориентирани JS приложения (JS design patterns) - Prototype, Constructor, Module, Singleton, Observer, Factory, Mixin, Decorator. Използване на Visual Studio Code.
