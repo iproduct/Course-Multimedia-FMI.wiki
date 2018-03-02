@@ -14,8 +14,7 @@
 |Представяне на курса, въведение в областта. Видове медии. Основни термини и понятия. Хипертекст и хипермедия. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia Аs Тhe Engine Оf Application State). Разработка от край до край на цялостни, разпределени хипермедийни приложения (Web 2.0 Mashups) – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST и БД.
 |* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation: Basic Web Concepts, HTTP [PDF,BG]]
 * [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation: Multimedia, Hypermedia, REST [PDF,EN]]
-* [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2018_011.pdf Presentation: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. [PDF,EN]]
-
+* [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2018_01.pdf Presentation 1: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns [PDF,EN]]
 
 |-
 |2
@@ -27,7 +26,7 @@
 |-
 |3
 |Обектно-ориентиран JavaScript. Примитивни типове и обекти. Достъп до обектите по референция. Свойства функции и методи. Използване на this. Методи call,  apply и bind. Прототипно наследяване (prototypal inheritance), полиморфизъм и предефиниране на методи (method overriding), класове и конструктори. Класово наследяване и използване на instanceof. Шаблони при реализация на обектно-ориентирани JS приложения (JS design patterns) - Prototype, Constructor, Module, Singleton, Observer, Factory, Mixin, Decorator. Използване на Visual Studio Code.
-|* [http://iproduct.org/wp-content/uploads/2017/02/JS_App_Development_2017.pdf Presentation: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns [PDF,EN]]
+|* [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2016_02.pdf Presentation 2: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6 [PDF,EN]]
 
 |-
 |4
