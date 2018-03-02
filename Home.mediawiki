@@ -29,7 +29,7 @@
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation).
 |}
 
-'''IMPORTANT''': All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1I38bryeUHQxj6-Ctag9e26wd1Rv8wEqelY-4h1ybxiE/edit?usp=sharing Shared document in GoogleDocs].
+'''IMPORTANT''': All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1IzngZgwNdhZe7USLJkeB9GTk8vgmKMQ56iAk0EyQ8co/edit?usp=sharing Shared document in GoogleDocs].
 
 
 === Course Program and Materials ===
