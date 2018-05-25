@@ -79,8 +79,9 @@
 |10
 |HTTP протокол и мултимедийни типове (MIME типове). Разработка на уеб услуги (APIs) – JavaScript Object Notation (JSON) APIs на Node.js + Express  сървърна платформа. Съхраняване и извличане на данните в/от NoSQL база от данни MongoDB/ RethinkDB. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia as the Engine of Application State)
 |* [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_06.pdf Presentation: Angular: Http Client, JSONP, CORS, RxJS]
-* [http://iproduct.org/wp-content/uploads/2017/05/IPT_Backend_Node_07.pdf Presentation: Event-driven asynchronous programming with Node.js]
-* [https://www.slideshare.net/manvendraprasad/express-js-56848061 Express.js Intro]
+* [http://iproduct.org/wp-content/uploads/2017/05/IPT_Backend_Node_07.pdf Presentation 7: Event-driven asynchronous programming with Node.js]
+* [https://www.slideshare.net/EyalV/nodejs-express-37327755 Express.js Intro 1]
+* [https://www.slideshare.net/manvendraprasad/express-js-56848061 Express.js Intro 2]
 * [https://expressjs.com/ Express.js Getting Started & Guides]
 
 |-
