@@ -31,7 +31,7 @@
 |-
 |4
 |Новости в ЕCMAScript 2015 (ES 6, Harmony) - класове, конструктори, let и var, ламбда функции (=>), Promises. JavaScript модули и модулни системи - CommonJS и ES 6. Инструменти за изглаждане на уеб приложения (build toolchain) - npm, babel, babel-cli, system.js, lite-server,  webpack. Конфигуриране на ES6 среда за разработка със System.js и Webpack, Webpack Dev Server, Hot Module Replacement, development/production конфигурации.
-| * [http://iproduct.org/wp-content/uploads/2017/03/IPT_JS_App_Development_2016_02.pdf Presentation 2: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
+| * [http://iproduct.org/wp-content/uploads/2017/03/IPT_JS_App_Development_2016_02.pdf Presentation: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
 
 |-
 |5
