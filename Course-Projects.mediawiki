@@ -33,7 +33,7 @@
 
 <!--* Примерно Задание 3: [http://iproduct.org/course/mmt/materials/MMT_Assignment_3_Example_2015.pdf "Резултати от тестване на начален прототип" (.pdf)]    -    [http://iproduct.org/course/mmt/materials/MMT_Assignment_3_Example_2015.docx Шаблон на документ за Задание 3 (.docx)]-->
 
-При разработването на проектите, трябва да се спазват [http://iproduct.org/course/mmt/rec.html изискванията към курсовите проекти].
+При разработването на проектите, трябва да се спазват [https://docs.google.com/document/d/1AixqRy1JuAQmVg8BPbMN3nCUx1xfKIcjV7sf9T5TWqI/edit?usp=sharing изискванията към курсовите проекти].
 
 
 # [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
