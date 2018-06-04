@@ -63,7 +63,7 @@
 
 |-
 |8
-|Разработка на интерактивни мултимедийни приложения с HTML 5 и JavaScript APIs – Audio, Video, Canvas, Drag-and-Drop, Camera & Microphone, Geolocation & Maps, Local Storage, History, File API, WebSocket. Разработка на цялостно разпределено хипермедийно приложение (Web 2.0 Mashup) от край до край – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST / JSON APIs и БД.
+|Разработка на интерактивни мултимедийни приложения с HTML 5 и JavaScript APIs: Audio, Video, Canvas, Camera & Microphone, Geolocation & Maps, Local Storage, History, File API, WebSocket. Разработка на разпределени (fullstack) хипермедийни приложения (Web 2.0 Mashups) – SPA Angular 5 клиент + REST / JSON APIs  + MongoDB.
 |* [http://iproduct.org/course/mmt/materials/WebDesign_2.pdf Презентация: Графика за уеб [.pdf]]
 * [http://iproduct.org/course/mmt/materials/WebDesign_3.pdf Презентация: Уеб мултимедия. Вграждане на аудио и видео с HTML 5 [.pdf]]
 * [http://www.w3schools.com/html/html5_intro.asp Уроци за HTML 5 APIs във W3Schools]
