@@ -58,8 +58,7 @@
 * [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Backend_Node_Iliev_07.pdf Presentation: Event-driven asynchronous programming with Node.js]
 * [https://www.w3schools.com/nodejs/default.asp Node.JS tutorial at W3Schools]
 * [https://www.w3schools.com/nodejs/nodejs_mongodb.asp Node.js MongoDB tutorial at W3Schools]
-* [https://www.slideshare.net/EyalV/nodejs-express-37327755 Express.js Intro 1]
-* [https://www.slideshare.net/manvendraprasad/express-js-56848061 Express.js Intro 2]
+* [https://www.slideshare.net/EyalV/nodejs-express-37327755 Express.js Intro]
 * [https://expressjs.com/ Express.js Getting Started & Guides]
 
 |-
