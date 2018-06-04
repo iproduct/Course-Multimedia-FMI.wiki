@@ -66,10 +66,9 @@
 |Разработка на интерактивни мултимедийни приложения с HTML 5 и JavaScript APIs: Audio, Video, Canvas, Camera & Microphone, Geolocation & Maps, Local Storage, History, File API, WebSocket. Разработка на разпределени (fullstack) хипермедийни приложения (Web 2.0 Mashups) – SPA Angular 5 клиент + REST / JSON APIs  + MongoDB.
 |* [http://iproduct.org/course/mmt/materials/WebDesign_2.pdf Презентация: Графика за уеб [.pdf]]
 * [http://iproduct.org/course/mmt/materials/WebDesign_3.pdf Презентация: Уеб мултимедия. Вграждане на аудио и видео с HTML 5 [.pdf]]
+* [http://www.w3schools.com/html/html_media.asp Уеб мултимедия - уроци от W3Schools]
 * [http://www.w3schools.com/html/html5_intro.asp Уроци за HTML 5 APIs във W3Schools]
 * [http://www.w3schools.com/html/html5_canvas.asp Урок за <canvas> таг на W3Schools]
 * [https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Canvas_tutorial Урок за графика с <canvas> на Mozilla Developer Network (MDN)]
-* [http://www.w3schools.com/html/html_media.asp Уеб мултимедия - уроци от W3Schools]
-* [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_06.pdf Presentation: Angular: Http Client, JSONP, CORS, RxJS]
 
 |}
