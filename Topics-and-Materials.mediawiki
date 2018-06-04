@@ -45,7 +45,7 @@
 |Single Page Applications (SPA) с Angular 5 и TypeScript - Angular Command Line Interface (CLI), уеб компоненти, модули, свързване (binding), интерполация и вградени директиви, pipes, Angular услуги, инжектиране на зависимостите (dependency injection - DI), темплейт-базирани и реактивни форми. Създаване на собствени валидации и мулти-провайдъри.  Асинхронни операции и реактивно програмиране (Angular HttpClient и RxJS). Рутиране – HTML 5 History API, предаване на данни (data), асинхронно резолвиране (resolves), условия за преход (guards), „мързеливо“ зареждане (lazy loading). Анимации. Зони. Детекция на промените (change detection). Angular Material. Разработка на примерно приложение - Web Store.
 |* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_02.pdf Presentation: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
 
-* [http://iproduct.org/wp-content/uploads/2018/03/Angular2_TypeScript_Iliev_2017_03.pdf Presentation 3: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_03.pdf Presentation 3: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
 
 |-
 |7
