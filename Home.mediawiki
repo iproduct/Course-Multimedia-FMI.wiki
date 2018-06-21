@@ -32,6 +32,9 @@
 '''IMPORTANT''': All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1IzngZgwNdhZe7USLJkeB9GTk8vgmKMQ56iAk0EyQ8co/edit?usp=sharing Shared document in GoogleDocs].
 
 
+=='''IMPORTANT''': [https://docs.google.com/spreadsheets/d/1pUgZSG1Se2j0hHnLjhL8rwr21nH3R9fAQTv5uyM4CK4/edit?usp=sharing FINAL TEST RESULTS - COURSE MULTIMEDIA TECHNOLOGIES 2018] ==
+
+
 === Course Program and Materials ===
 
 # '''[https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/UchebnaPrograma_Ri-let_MMT.pdf Multimedia Technologies Course Program [.PDF]]'''
