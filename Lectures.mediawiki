@@ -28,12 +28,14 @@
 |Въведение в TypeScript – функции, интерфейси, duck typing,  класове и конструктори, public/private свойства, get and set достъп до свойства, static и instance страни, функционални типове и интерфейси, ламбда изрази и използване на this, optional/ default/ rest параметри,  разширяване на интерфейси, enums. Модули в TypeScript – namespaces/ modules, използване на import, export и require. Generic параметри на типа – generic функции и класове, generic конструктори, bounded generics. Извеждане на типа (type inference) и съвместимост на типове (type compatibility). Декоратори. Конфигуриране и разгръщане на TypeScript проект – tsconfig.json, typings, опции на компилатора. Инструменти – tsc, npm, webpack.
 |* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_02.pdf Introduction to TypeScript. Webpack. Slides 20-58. [PDF,EN]]
 * [https://www.typescriptlang.org/docs/handbook/ TypeScript Documentation Handbook]
+* Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/03-tsdemo-lab 03-tsdemo-lab]
 
 |-
 |4
 |Single Page Applications (SPA) с Angular 5 и TypeScript - Angular Command Line Interface (CLI), уеб компоненти, модули, свързване (binding), интерполация и вградени директиви, pipes, Angular услуги, инжектиране на зависимостите (dependency injection - DI).
 |* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_03.pdf Angular Components – Displaying Data, Handling User Input [PDF,EN]]
 * Angular Tutorial: [https://angular.io/guide/user-input User Input]
+* Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/04-ng-todos 04-ng-todos]
 
 |-
 |5
