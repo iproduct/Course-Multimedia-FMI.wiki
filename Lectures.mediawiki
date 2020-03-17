@@ -35,13 +35,13 @@
 |-
 |5
 |Темплейт-базирани и реактивни форми. Създаване на собствени валидации и мулти-провайдъри. Инжектиране на зависимостите в дълбочина (DI in depth, declarative and programmatic DI, injection tokens, hierarchical injectors).
-|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_02.pdf Presentation: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
-
-* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_03.pdf Presentation: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
-
-* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular_Typescript_Iliev_2018_04.pdf Presentation: Angular HTTP Client, JSONP, CORS, RxJS]
-
-*[https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_05.pdf Presentation: Routing and Navigation in Angular SPA]
+|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_04.pdf Presentation: Angular Components – Forms and Validation. Services and DI [PDF,EN]]]
+* [https://angular.io/guide/template-syntax Angular Tutorial: Template Syntax]
+* [https://angular.io/guide/forms Angular Tutorial: Template-Driven Forms]
+* [https://angular.io/guide/reactive-forms Angular Tutorial: Reactive Forms]
+* [https://angular.io/guide/dependency-injection Tutorial: Dependency Injection]
+* [https://angular.io/guide/hierarchical-dependency-injection Tutorial: Hierarchical injectors]
+* [https://angular.io/guide/dependency-injection-providers Tutorial: Dependency providers]
 
 |-
 |6
