@@ -32,7 +32,7 @@
 
 |-
 |4
-|Single Page Applications (SPA) с Angular 5 и TypeScript - Angular Command Line Interface (CLI), уеб компоненти, модули, свързване (binding), интерполация и вградени директиви, pipes, Angular услуги, инжектиране на зависимостите (dependency injection - DI).
+|Single Page Applications (SPA) с Angular и TypeScript - Angular Command Line Interface (CLI), уеб компоненти, модули, свързване (binding), интерполация и вградени директиви, pipes, Angular услуги, инжектиране на зависимостите (dependency injection - DI).
 |* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_03.pdf Angular Components – Displaying Data, Handling User Input [PDF,EN]]
 * Angular Tutorial: [https://angular.io/guide/user-input User Input]
 * Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/04-ng-todos 04-ng-todos]
