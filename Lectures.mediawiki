@@ -68,7 +68,6 @@
 |Видове медии. Основни термини и понятия. Хипертекст и хипермедия. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia Аs Тhe Engine Оf Application State). Разработка от край до край на цялостни, разпределени хипермедийни приложения (Web 2.0 Mashups) – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST и БД.
 |* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation: Basic Web Concepts, HTTP [PDF,BG]]
 * [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation: Multimedia, Hypermedia, REST [PDF,EN]]
-* [http://iproduct.org/wp-content/uploads/2018/03/IPT_JS_App_Development_2018_01.pdf Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns]
 
 |-
 |10
@@ -80,8 +79,7 @@
 |-
 |11
 |HTTP протокол и мултимедийни типове (MIME типове). Разработка на уеб услуги (APIs) – JavaScript Object Notation (JSON) APIs на Node.js + Express.js  сървърна платформа. Съхраняване и извличане на данните в/от NoSQL база от данни MongoDB. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia as the Engine of Application State). Шаблони и добри практики при проектиране и реализация на REST/JSON APIs. Практическа реализация на TestManager JSON API с Express.js.
-|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular_Typescript_Iliev_2018_04.pdf Presentation: Angular HTTP Client, JSONP, CORS, RxJS]
-* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Backend_Node_Iliev_07.pdf Presentation: Event-driven asynchronous programming with Node.js]
+|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Backend_Node_Iliev_07.pdf Presentation: Event-driven asynchronous programming with Node.js]
 * [https://www.w3schools.com/nodejs/default.asp Node.JS tutorial at W3Schools]
 * [https://www.w3schools.com/nodejs/nodejs_mongodb.asp Node.js MongoDB tutorial at W3Schools]
 * [https://www.slideshare.net/EyalV/nodejs-express-37327755 Express.js Intro]
