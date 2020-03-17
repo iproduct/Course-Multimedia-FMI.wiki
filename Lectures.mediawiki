@@ -12,7 +12,7 @@
 |- 
 |1
 |Представяне на курса, въведение в областта. Обектно-ориентиран JavaScript. Примитивни типове и обекти. Достъп до обектите по референция. Свойства функции и методи. Използване на this. Методи call,  apply и bind. Прототипно наследяване (prototypal inheritance), полиморфизъм и предефиниране на методи (method overriding), класове и конструктори. Класово наследяване и използване на instanceof. Шаблони при реализация на обектно-ориентирани JS приложения (JS design patterns) - Prototype, Constructor, Module, Singleton, Observer, Factory, Mixin, Decorator. Събитийно ориентирано програмиране с JavaScript - DOM Level 3 event handling. Използване на Visual Studio Code.
-|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_01.pdf Presentation: Object Oriented JavaScript. Design Patterns. DOM Event Handling. [PDF,EN]]
+|* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_01.pdf Object Oriented JavaScript. Design Patterns. DOM Event Handling. [PDF,EN]]
 * Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/01-js-intro 01-js-intro]
 * Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/01-js-design-patterns 01-js-design-patterns]
 * Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/01-js-events 01-js-events]
@@ -20,31 +20,31 @@
 |-
 |2
 |Новости в ЕCMAScript 6, 7 и 8 - класове, конструктори, let и var, ламбда функции (=>), destructuring, Rest/Spread, Promises, async/await, import() и др. JavaScript модули и модулни системи - CommonJS и ES 6. Инструменти за изглаждане на уеб приложения (build toolchain) - npm, lite-server.  
-| * [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_02.pdf Presentation: Novelties in ECMAScript 6 - Classes, Lambdas, Promises, Async/Await, Modules. Slides 1-19. [PDF,EN]]
+| * Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_02.pdf Novelties in ECMAScript 6 - Classes, Lambdas, Promises, Async/Await, Modules. Slides 1-19. [PDF,EN]]
 * Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/02-es6-features 02-es6-features]
 
 |-
 |3
 |Въведение в TypeScript – функции, интерфейси, duck typing,  класове и конструктори, public/private свойства, get and set достъп до свойства, static и instance страни, функционални типове и интерфейси, ламбда изрази и използване на this, optional/ default/ rest параметри,  разширяване на интерфейси, enums. Модули в TypeScript – namespaces/ modules, използване на import, export и require. Generic параметри на типа – generic функции и класове, generic конструктори, bounded generics. Извеждане на типа (type inference) и съвместимост на типове (type compatibility). Декоратори. Конфигуриране и разгръщане на TypeScript проект – tsconfig.json, typings, опции на компилатора. Инструменти – tsc, npm, webpack.
-|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_02.pdf Presentation: Introduction to TypeScript. Webpack. Slides 20-58. [PDF,EN]]
+|* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_02.pdf Introduction to TypeScript. Webpack. Slides 20-58. [PDF,EN]]
 * [https://www.typescriptlang.org/docs/handbook/ TypeScript Documentation Handbook]
 
 |-
 |4
 |Single Page Applications (SPA) с Angular 5 и TypeScript - Angular Command Line Interface (CLI), уеб компоненти, модули, свързване (binding), интерполация и вградени директиви, pipes, Angular услуги, инжектиране на зависимостите (dependency injection - DI).
-|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_03.pdf Presentation: Angular Components – Displaying Data, Handling User Input [PDF,EN]]
-* [https://angular.io/guide/user-input Angular Tutorial: User Input]
+|* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_03.pdf Angular Components – Displaying Data, Handling User Input [PDF,EN]]
+* Angular Tutorial: [https://angular.io/guide/user-input User Input]
 
 |-
 |5
 |Темплейт-базирани и реактивни форми. Създаване на собствени валидации и мулти-провайдъри. Инжектиране на зависимостите в дълбочина (DI in depth, declarative and programmatic DI, injection tokens, hierarchical injectors).
-|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_04.pdf Presentation: Angular Components – Forms and Validation. Services and DI [PDF,EN]]]
-* [https://angular.io/guide/template-syntax Angular Tutorial: Template Syntax]
-* [https://angular.io/guide/forms Angular Tutorial: Template-Driven Forms]
-* [https://angular.io/guide/reactive-forms Angular Tutorial: Reactive Forms]
-* [https://angular.io/guide/dependency-injection Tutorial: Dependency Injection]
-* [https://angular.io/guide/hierarchical-dependency-injection Tutorial: Hierarchical injectors]
-* [https://angular.io/guide/dependency-injection-providers Tutorial: Dependency providers]
+|* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_04.pdf Angular Components – Forms and Validation. Services and DI [PDF,EN]]]
+* Tutorial: [https://angular.io/guide/template-syntax Template Syntax]
+* Tutorial: [https://angular.io/guide/forms Template-Driven Forms]
+* Tutorial: [https://angular.io/guide/reactive-forms Reactive Forms]
+* Tutorial: [https://angular.io/guide/dependency-injection Dependency Injection]
+* Tutorial: [https://angular.io/guide/hierarchical-dependency-injection Hierarchical injectors]
+* Tutorial: [https://angular.io/guide/dependency-injection-providers Dependency providers]
 
 |-
 |6
