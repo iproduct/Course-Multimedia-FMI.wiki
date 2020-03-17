@@ -11,38 +11,46 @@
 
 |- 
 |1
-|Представяне на курса, въведение в областта. Видове медии. Основни термини и понятия. Хипертекст и хипермедия. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia Аs Тhe Engine Оf Application State). Разработка от край до край на цялостни, разпределени хипермедийни приложения (Web 2.0 Mashups) – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST и БД.
-|* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation: Basic Web Concepts, HTTP [PDF,BG]]
-* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation: Multimedia, Hypermedia, REST [PDF,EN]]
-* [http://iproduct.org/wp-content/uploads/2018/03/IPT_JS_App_Development_2018_01.pdf Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns]
-
-|-
-|2
-|Мултимедия и Интернет – специфика на проектирането на мултимедийни уеб приложения. Проектиране и тестване на изживяването на потребителите – User Experience (UX). Стартиране на мултимедиен уеб проект – дефиниране на целите, анализ на групите потребители и техните нужди. Дефиниране на сценарии за употреба. Подход на прототипиране. Lean UX методология за разработка на мултимедийни уеб приложения. 
-|* [http://iproduct.org/wp-content/uploads/2017/02/Design_Usability_LeanUX.pdf Presentation: Design. Usability. User Experience (UX). LeanUX [PDF,BG]]
-* Usability Recommendations by Jakub Linowski: [http://goodui.org ]
-
-
-|-
-|3
-|Обектно-ориентиран JavaScript. Примитивни типове и обекти. Достъп до обектите по референция. Свойства функции и методи. Използване на this. Методи call,  apply и bind. Прототипно наследяване (prototypal inheritance), полиморфизъм и предефиниране на методи (method overriding), класове и конструктори. Класово наследяване и използване на instanceof. Шаблони при реализация на обектно-ориентирани JS приложения (JS design patterns) - Prototype, Constructor, Module, Singleton, Observer, Factory, Mixin, Decorator. Използване на Visual Studio Code.
+|Представяне на курса, въведение в областта. Обектно-ориентиран JavaScript. Примитивни типове и обекти. Достъп до обектите по референция. Свойства функции и методи. Използване на this. Методи call,  apply и bind. Прототипно наследяване (prototypal inheritance), полиморфизъм и предефиниране на методи (method overriding), класове и конструктори. Класово наследяване и използване на instanceof. Шаблони при реализация на обектно-ориентирани JS приложения (JS design patterns) - Prototype, Constructor, Module, Singleton, Observer, Factory, Mixin, Decorator. Използване на Visual Studio Code.
 |* [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2016_02.pdf Presentation: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6 [PDF,EN]]
 
 |-
-|4
+|2
 |Новости в ЕCMAScript 6, 7 и 8 - класове, конструктори, let и var, ламбда функции (=>), destructuring, Rest/Spread, Promises, async/await, import() и др. JavaScript модули и модулни системи - CommonJS и ES 6. Инструменти за изглаждане на уеб приложения (build toolchain) - npm, babel, lite-server,  webpack. Конфигуриране на ES6 среда за разработка с webpack, webpack-dev-server, hot module replacement, development/production/test конфигурации.
 | * [http://iproduct.org/wp-content/uploads/2017/03/IPT_JS_App_Development_2016_02.pdf Presentation: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
 
 
 |-
-|5
+|3
 |Въведение в TypeScript – функции, интерфейси, duck typing,  класове и конструктори, public/private свойства, get and set достъп до свойства, static и instance страни, функционални типове и интерфейси, ламбда изрази и използване на this, optional/ default/ rest параметри,  разширяване на интерфейси, enums. Модули в TypeScript – namespaces/ modules, използване на import, export и require. Generic параметри на типа – generic функции и класове, generic конструктори, bounded generics. Извеждане на типа (type inference) и съвместимост на типове (type compatibility). Декоратори. Конфигуриране и разгръщане на TypeScript проект – tsconfig.json, typings, опции на компилатора. Инструменти – tsc, npm, webpack.
 |* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular_Typescript_Iliev_2018_01.pdf Presentation: Introduction to TypeScript. Building and Deploying TypeScript Project]
 * [https://www.typescriptlang.org/docs/home.html TypeScript Documentation Handbook]
 
 |-
+|4
+|Single Page Applications (SPA) с Angular 5 и TypeScript - Angular Command Line Interface (CLI), уеб компоненти, модули, свързване (binding), интерполация и вградени директиви, pipes, Angular услуги, инжектиране на зависимостите (dependency injection - DI).
+|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_02.pdf Presentation: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
+
+* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_03.pdf Presentation: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+
+* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular_Typescript_Iliev_2018_04.pdf Presentation: Angular HTTP Client, JSONP, CORS, RxJS]
+
+*[https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_05.pdf Presentation: Routing and Navigation in Angular SPA]
+
+|-
+|5
+|Темплейт-базирани и реактивни форми. Създаване на собствени валидации и мулти-провайдъри.  Асинхронни операции и реактивно програмиране (Angular HttpClient и RxJS). 
+|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_02.pdf Presentation: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
+
+* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_03.pdf Presentation: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+
+* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular_Typescript_Iliev_2018_04.pdf Presentation: Angular HTTP Client, JSONP, CORS, RxJS]
+
+*[https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_05.pdf Presentation: Routing and Navigation in Angular SPA]
+
+|-
 |6
-|Single Page Applications (SPA) с Angular 5 и TypeScript - Angular Command Line Interface (CLI), уеб компоненти, модули, свързване (binding), интерполация и вградени директиви, pipes, Angular услуги, инжектиране на зависимостите (dependency injection - DI), темплейт-базирани и реактивни форми. Създаване на собствени валидации и мулти-провайдъри.  Асинхронни операции и реактивно програмиране (Angular HttpClient и RxJS). Рутиране – HTML 5 History API, предаване на данни (data), асинхронно резолвиране (resolves), условия за преход (guards), „мързеливо“ зареждане (lazy loading). Анимации. Зони. Детекция на промените (change detection). Angular Material. Разработка на примерно приложение - Web Store.
+|Рутиране – HTML 5 History API, предаване на данни (data), асинхронно резолвиране (resolves), условия за преход (guards), „мързеливо“ зареждане (lazy loading). Анимации. Зони. Детекция на промените (change detection). 
 |* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_02.pdf Presentation: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
 
 * [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_03.pdf Presentation: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
@@ -53,6 +61,31 @@
 
 |-
 |7
+|Angular Material. Разработка на примерно приложение - Web Store.
+|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_02.pdf Presentation: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
+
+* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_03.pdf Presentation: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
+
+* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular_Typescript_Iliev_2018_04.pdf Presentation: Angular HTTP Client, JSONP, CORS, RxJS]
+
+*[https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular2_TypeScript_Iliev_2018_05.pdf Presentation: Routing and Navigation in Angular SPA]
+
+|-
+|8
+|Видове медии. Основни термини и понятия. Хипертекст и хипермедия. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia Аs Тhe Engine Оf Application State). Разработка от край до край на цялостни, разпределени хипермедийни приложения (Web 2.0 Mashups) – с богат JavaScript клиент, собствени и готови уеб услуги в стил REST и БД.
+|* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Web_Basics.pdf Presentation: Basic Web Concepts, HTTP [PDF,BG]]
+* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation: Multimedia, Hypermedia, REST [PDF,EN]]
+* [http://iproduct.org/wp-content/uploads/2018/03/IPT_JS_App_Development_2018_01.pdf Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns]
+
+|-
+|9
+|Мултимедия и Интернет – специфика на проектирането на мултимедийни уеб приложения. Проектиране и тестване на изживяването на потребителите – User Experience (UX). Стартиране на мултимедиен уеб проект – дефиниране на целите, анализ на групите потребители и техните нужди. Дефиниране на сценарии за употреба. Подход на прототипиране. Lean UX методология за разработка на мултимедийни уеб приложения. 
+|* [http://iproduct.org/wp-content/uploads/2017/02/Design_Usability_LeanUX.pdf Presentation: Design. Usability. User Experience (UX). LeanUX [PDF,BG]]
+* Usability Recommendations by Jakub Linowski: [http://goodui.org ]
+
+
+|-
+|10
 |HTTP протокол и мултимедийни типове (MIME типове). Разработка на уеб услуги (APIs) – JavaScript Object Notation (JSON) APIs на Node.js + Express.js  сървърна платформа. Съхраняване и извличане на данните в/от NoSQL база от данни MongoDB. Софтуерен архитектурен стил REST (REpresentational State Transfer) и HATEOAS (Hypermedia as the Engine of Application State). Шаблони и добри практики при проектиране и реализация на REST/JSON APIs. Практическа реализация на TestManager JSON API с Express.js.
 |* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Angular_Typescript_Iliev_2018_04.pdf Presentation: Angular HTTP Client, JSONP, CORS, RxJS]
 * [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/Backend_Node_Iliev_07.pdf Presentation: Event-driven asynchronous programming with Node.js]
@@ -62,7 +95,7 @@
 * [https://expressjs.com/ Express.js Getting Started & Guides]
 
 |-
-|8
+|11
 |Разработка на интерактивни мултимедийни приложения с HTML 5 и JavaScript APIs: Audio, Video, Canvas, Camera & Microphone, Geolocation & Maps, Local Storage, History, File API, WebSocket. Разработка на разпределени (fullstack) хипермедийни приложения (Web 2.0 Mashups) – SPA Angular 5 клиент + REST / JSON APIs  + MongoDB.
 |* [http://iproduct.org/course/mmt/materials/WebDesign_2.pdf Презентация: Графика за уеб [.pdf]]
 * [http://iproduct.org/course/mmt/materials/WebDesign_3.pdf Презентация: Уеб мултимедия. Вграждане на аудио и видео с HTML 5 [.pdf]]
