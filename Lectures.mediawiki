@@ -13,12 +13,13 @@
 |1
 |Представяне на курса, въведение в областта. Обектно-ориентиран JavaScript. Примитивни типове и обекти. Достъп до обектите по референция. Свойства функции и методи. Използване на this. Методи call,  apply и bind. Прототипно наследяване (prototypal inheritance), полиморфизъм и предефиниране на методи (method overriding), класове и конструктори. Класово наследяване и използване на instanceof. Шаблони при реализация на обектно-ориентирани JS приложения (JS design patterns) - Prototype, Constructor, Module, Singleton, Observer, Factory, Mixin, Decorator. Събитийно ориентирано програмиране с JavaScript - DOM Level 3 event handling. Използване на Visual Studio Code.
 |* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_01.pdf Presentation: Object Oriented JavaScript. Design Patterns. DOM Event Handling. [PDF,EN]]
+* Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/01-js-intro 01-js-intro]
 
 |-
 |2
 |Новости в ЕCMAScript 6, 7 и 8 - класове, конструктори, let и var, ламбда функции (=>), destructuring, Rest/Spread, Promises, async/await, import() и др. JavaScript модули и модулни системи - CommonJS и ES 6. Инструменти за изглаждане на уеб приложения (build toolchain) - npm, lite-server.  
 | * [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_02.pdf Presentation: Novelties in ECMAScript 6 - Classes, Lambdas, Promises, Async/Await, Modules. Slides 1-19. [PDF,EN]]
-
+* Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/02-es6-features 02-es6-features]
 
 |-
 |3
