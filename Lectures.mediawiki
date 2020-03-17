@@ -17,7 +17,7 @@
 |-
 |2
 |Новости в ЕCMAScript 6, 7 и 8 - класове, конструктори, let и var, ламбда функции (=>), destructuring, Rest/Spread, Promises, async/await, import() и др. JavaScript модули и модулни системи - CommonJS и ES 6. Инструменти за изглаждане на уеб приложения (build toolchain) - npm, lite-server.  
-| * [http://iproduct.org/wp-content/uploads/2017/03/IPT_JS_App_Development_2016_02.pdf Presentation: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
+| * [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_02.pdf Presentation: Novelties in ECMAScript 6 - Classes, Lambdas, Promises, Async/Await, Modules [PDF,EN]]
 
 
 |-
