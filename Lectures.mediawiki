@@ -12,7 +12,7 @@
 |- 
 |1
 |Представяне на курса, въведение в областта. Обектно-ориентиран JavaScript. Примитивни типове и обекти. Достъп до обектите по референция. Свойства функции и методи. Използване на this. Методи call,  apply и bind. Прототипно наследяване (prototypal inheritance), полиморфизъм и предефиниране на методи (method overriding), класове и конструктори. Класово наследяване и използване на instanceof. Шаблони при реализация на обектно-ориентирани JS приложения (JS design patterns) - Prototype, Constructor, Module, Singleton, Observer, Factory, Mixin, Decorator. Събитийно ориентирано програмиране с JavaScript - DOM Level 3 event handling. Използване на Visual Studio Code.
-|* [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2016_02.pdf Presentation: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6 [PDF,EN]]
+|* [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_01.pdf Presentation: Object Oriented JavaScript. Design Patterns. DOM Event Handling. [PDF,EN]]
 
 |-
 |2
