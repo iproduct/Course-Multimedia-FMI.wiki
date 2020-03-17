@@ -44,6 +44,7 @@
 * Tutorial: [https://angular.io/guide/template-syntax Template Syntax]
 * Tutorial: [https://angular.io/guide/forms Template-Driven Forms]
 * Tutorial: [https://angular.io/guide/reactive-forms Reactive Forms]
+* Tutorial: [https://angular.io/guide/form-validation Form Validation]
 * Tutorial: [https://angular.io/guide/dependency-injection Dependency Injection]
 * Tutorial: [https://angular.io/guide/hierarchical-dependency-injection Hierarchical injectors]
 * Tutorial: [https://angular.io/guide/dependency-injection-providers Dependency providers]
