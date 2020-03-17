@@ -38,7 +38,7 @@
 * Project: [https://github.com/iproduct/Course-Multimedia-FMI/tree/master/04-ng-todos 04-ng-todos]
 
 |-
-|5 & 6
+|5 - 6
 |Темплейт-базирани и реактивни форми. Създаване на собствени валидации и мулти-провайдъри. Инжектиране на зависимостите в дълбочина (DI in depth, declarative and programmatic DI, injection tokens, hierarchical injectors).
 |* Presentation: [https://github.com/iproduct/Course-Multimedia-FMI/blob/master/docs/MMT_2020_04.pdf Angular Components – Forms and Validation. Services and DI [PDF,EN]]]
 * Tutorial: [https://angular.io/guide/template-syntax Template Syntax]
